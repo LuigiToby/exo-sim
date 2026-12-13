@@ -1,4 +1,4 @@
-for (const button of document.querySelectorAll('.portfolio-demo-play')) {
+for (const button of document.querySelectorAll('.project-play')) {
   const video = button.closest('figure').querySelector('video');
 
   video.controls = false;
